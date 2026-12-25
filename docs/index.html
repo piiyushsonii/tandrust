@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tandrust — Liquid Glass Calorie, Macro &amp; Workout Tracker</title>
+  <meta name="description" content="Native Android fitness and nutrition tracker with Liquid Glass Compose UI, Health Connect sync, English/Hinglish meal logging, and structured strength tracking.">
+  <meta name="theme-color" content="#0b1512">
+  <link rel="canonical" href="https://piiyushsonii.github.io/tandrust/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tandrust — Liquid Glass Nutrition &amp; Workout Tracker">
+  <meta property="og:description" content="Track calories, Indian &amp; global foods, Hinglish voice meals, workouts, and 7-day trends in a native Kotlin &amp; Compose Android app.">
+  <meta property="og:url" content="https://piiyushsonii.github.io/tandrust/">
+  <meta property="og:image" content="https://piiyushsonii.github.io/tandrust/assets/dashboard.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      --bg: #07100e;
+      --surface: rgba(20, 40, 34, 0.72);
+      --border: rgba(110, 231, 183, 0.16);
+      --ink: #ecf7f3;
+      --muted: #98b8ad;
+      --accent: #10b981;
+      --accent-soft: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: radial-gradient(circle at 18% 0%, #103329 0%, var(--bg) 52%), var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 56px; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.15rem; letter-spacing: 0.02em; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
+    .dot { width: 12px; height: 12px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 18px var(--accent); }
+    .btn { display: inline-block; padding: 10px 18px; border-radius: 99px; border: 1px solid var(--border); color: var(--ink); text-decoration: none; font-size: 0.92rem; background: var(--surface); }
+    .btn-primary { background: var(--accent); color: #052219; font-weight: 600; border-color: transparent; }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 14ch; margin-bottom: 18px; }
+    h1 span { color: var(--accent-soft); }
+    .lead { color: var(--muted); font-size: 1.12rem; max-width: 58ch; margin-bottom: 28px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 40px 0 56px; }
+    .stat { padding: 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--border); }
+    .stat strong { display: block; font-size: 1.35rem; color: var(--accent-soft); }
+    .stat span { color: var(--muted); font-size: 0.88rem; }
+    h2 { font-size: 1.45rem; margin-bottom: 20px; letter-spacing: -0.01em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    figure { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 14px; overflow: hidden; }
+    figure img { width: 100%; height: auto; border-radius: 14px; display: block; }
+    figcaption { color: var(--muted); font-size: 0.86rem; text-align: center; margin-top: 10px; }
+    footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    footer a { color: var(--accent-soft); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top"><span class="dot"></span>Tandrust</a>
+      <a class="btn" href="https://github.com/piiyushsonii/tandrust">View on GitHub &rarr;</a>
+    </header>
+    <main id="top">
+      <h1>Liquid glass <span>fitness &amp; nutrition</span> tracking.</h1>
+      <p class="lead">Native Kotlin &amp; Jetpack Compose Android app pairing a calm emerald glass dashboard with Health Connect sync, English &amp; Hinglish meal logging, and structured strength workouts.</p>
+      <a class="btn btn-primary" href="https://github.com/piiyushsonii/tandrust">Explore Source Code</a>
+
+      <section class="stats" aria-label="Key metrics">
+        <div class="stat"><strong>39 Foods</strong><span>Indian &amp; global catalog</span></div>
+        <div class="stat"><strong>28 Exercises</strong><span>3 structured workout splits</span></div>
+        <div class="stat"><strong>Hinglish + EN</strong><span>Voice &amp; text meal logger</span></div>
+        <div class="stat"><strong>Health Connect</strong><span>Steps, weight, burn &amp; meals</span></div>
+      </section>
+
+      <h2>App Preview</h2>
+      <section class="grid">
+        <figure><img src="./assets/dashboard.png" alt="Tandrust Daily Energy dashboard"><figcaption>Daily Energy &amp; Macro Dashboard</figcaption></figure>
+        <figure><img src="./assets/onboarding.png" alt="Tandrust onboarding"><figcaption>Personalized Target Setup</figcaption></figure>
+        <figure><img src="./assets/voice-logger.png" alt="Tandrust English and Hinglish voice logger"><figcaption>Voice / Text Meal Logger</figcaption></figure>
+        <figure><img src="./assets/food-database.png" alt="Tandrust food database"><figcaption>Indian &amp; Global Food DB</figcaption></figure>
+        <figure><img src="./assets/workouts.png" alt="Tandrust workout logger"><figcaption>Strength Workout Logger</figcaption></figure>
+        <figure><img src="./assets/progress.png" alt="Tandrust progress tracking"><figcaption>7-Day Trend &amp; Adherence</figcaption></figure>
+      </section>
+    </main>
+    <footer>
+      <span>Tandrust · Kotlin &amp; Jetpack Compose (Android)</span>
+      <a href="https://github.com/piiyushsonii/tandrust">github.com/piiyushsonii/tandrust</a>
+    </footer>
+  </div>
+</body>
+</html>

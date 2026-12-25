@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer translucent liquid glass ring -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:fillColor="#18FFFFFF"
+        android:strokeWidth="3.5">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="25"
+                android:startY="25"
+                android:endX="83"
+                android:endY="83">
+                <item android:offset="0.0" android:color="#FF6EE7B7" />
+                <item android:offset="0.5" android:color="#FF34D399" />
+                <item android:offset="1.0" android:color="#FF38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Top-left specular rim highlight -->
+    <path
+        android:pathData="M29,48 A26,26 0 0,1 60,28"
+        android:fillColor="#00000000"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeColor="#AAFFFFFF" />
+    <!-- Stylized Liquid 'T' / Flame-Leaf Mark -->
+    <path
+        android:pathData="M37,42 C37,39.5 39,38 41.5,38 L66.5,38 C69,38 71,39.5 71,42 C71,44.5 69,46 66.5,46 L58,46 L58,69 C58,72.5 56,74.5 54,74.5 C52,74.5 50,72.5 50,69 L50,46 L41.5,46 C39,46 37,44.5 37,42 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="38"
+                android:endX="68"
+                android:endY="74">
+                <item android:offset="0.0" android:color="#FFFFFFFF" />
+                <item android:offset="0.45" android:color="#FF6EE7B7" />
+                <item android:offset="1.0" android:color="#FF38BDF8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle energy spark accent dot -->
+    <path
+        android:pathData="M67,63 A4,4 0 1,1 66.99,63 Z"
+        android:fillColor="#FFFBBF24" />
+</vector>
